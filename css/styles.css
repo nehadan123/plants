@@ -33,7 +33,8 @@ a:focus,button:focus,input:focus{
     outline:3px solid var(--terra);
     outline-offset:2px
 }
-.container{width:100%;
+.container{
+    width:100%;
     max-width:1000px;
     margin:0 auto;
     padding:24px 16px
