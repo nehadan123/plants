@@ -122,7 +122,6 @@ a:focus,button:focus,input:focus{
     border-radius:999px;
     font:600 1rem system-ui,sans-serif;
     text-decoration:none;
-    cursor:pointer
 }
 .btn-primary{
     background:var(--fern);
