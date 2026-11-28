@@ -39,17 +39,6 @@ a:focus,button:focus,input:focus{
     margin:0 auto;
     padding:24px 16px
 }
-.skip{
-    position:absolute;
-    left:-999px
-}
-.skip:focus{
-    left:8px;
-    top:8px;
-    z-index:10;
-    background:#fff;
-    padding:8px
-}
 
 /* header: flexbox */
 .site-header{
