@@ -237,7 +237,7 @@ a:focus,button:focus,input:focus{
         padding:40px
     }
     .hero{
-        grid-template-columns:1.2fr 1fr
+        grid-template-columns:2fr 1fr
     }
     .card-grid,.detail-layout{
         grid-template-columns:1fr 1fr
